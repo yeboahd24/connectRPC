@@ -3,7 +3,7 @@
 Minimal authentication service using Connect RPC with JWT tokens and PostgreSQL.
 
 ## How Connect RPC Works
-
+```
 ┌─────────────────┐
 │   .proto file   │ (Source of truth)
 └────────┬────────┘
@@ -18,7 +18,7 @@ Minimal authentication service using Connect RPC with JWT tokens and PostgreSQL.
 │(protoc-gen-    │     │ Client constructor│
 │  connect-go)    │     │                  │
 └─────────────────┘     └──────────────────┘
-
+```
 Connect RPC is a simple, modern RPC framework that works over HTTP/1.1 and HTTP/2:
 
 1. **Define Service in Proto** - Write service definitions in `.proto` files
